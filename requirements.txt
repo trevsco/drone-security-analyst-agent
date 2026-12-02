@@ -1,0 +1,9 @@
+pydantic>=2.7.0
+langchain>=0.3.0
+langchain-core>=0.3.0
+pillow>=10.0.0
+opencv-python-headless>=4.9.0
+numpy>=1.26.0
+rich>=13.7.0
+reportlab>=4.1.0
+pytest>=8.0.0
