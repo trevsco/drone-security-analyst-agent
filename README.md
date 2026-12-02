@@ -30,7 +30,6 @@ drone-security-analyst-agent/
 │   ├── ARCHITECTURE.md               # Pipeline diagrams (Mermaid) & VLM/indexing trade-offs
 │   ├── FEATURE_SPEC.md               # Property owner value proposition & core requirements
 │   ├── TESTING.md                    # QA test matrix & execution guide
-│   ├── DEMO_VOICEOVER_SCRIPT.md      # Step-by-step narration script for demo video
 │   └── Drone_Security_Analyst_Report.pdf
 ├── scripts/
 │   └── generate_report.py            # Generates the PDF evaluation report from live run outputs
