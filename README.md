@@ -102,11 +102,6 @@ Process an `.mp4` video file via OpenCV frame extraction (use `--backend blip` o
 .\.venv\Scripts\python.exe -m drone_security.cli video artifacts/patrol_demo.mp4 --backend simulated --zone "Main Gate" --interactive
 ```
 
-Regenerate the PDF evaluation report (optionally embedding your uploaded demo video link):
-
-```powershell
-.\.venv\Scripts\python.exe scripts/generate_report.py --video-url "https://drive.google.com/..."
-```
 
 Run automated QA tests:
 
